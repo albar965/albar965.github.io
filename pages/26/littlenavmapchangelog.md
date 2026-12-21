@@ -1,7 +1,7 @@
 ---
 layout: subpage
 title:  "Changelog for 2.6 Versions"
-date:   2020-12-11 12:00:00 +0100
+date:   2026-12-21 16:00:00 +0100
 ---
 
 [Alex’ Projects](/index.html)
@@ -49,7 +49,7 @@ This page contains changes for the current version only. See [CHANGELOG.txt](htt
 * _Little Navmap_ now uses its own flight plan format which allows removing most of the
   warning dialogs. Flight plan saving and loading logic has changed completely.
 * User can add remarks or comments on flight plan and flight plan waypoints. See tab `Flight Plan
-  Remarks` in `Flight Planning` dock window. Right click on flight plan waypoint in plan table or map
+  Remarks` in `Flight Planning` dock window. Right-click on flight plan waypoint in plan table or map
   and select `Edit Flight Plan Position Remarks`.
 * Program suggests to create a recommended folder structure on first startup. Click
   `Do not show this dialog again` and press `Cancel` if you do not like this.
@@ -124,10 +124,10 @@ This page contains changes for the current version only. See [CHANGELOG.txt](htt
 * Added remarks tab to flight planning window which is saved with the new flight plan format.
   Adding change indication `*` to flight plan remarks tab only if it has text.
 * Added region, name and comment fields for user defined flight plan points (green rectangles)
-  which can be saved in LNMPLN format. Right click on user defined flight plan position in the map or
+  which can be saved in LNMPLN format. Right-click on user defined flight plan position in the map or
   flight plan table to edit.
 * New option to add comments for waypoints and other navaids in flight plan. Limited to departure,
-  destination and en-route points. Not available for alternate and procedure waypoints. Right click
+  destination and en-route points. Not available for alternate and procedure waypoints. Right-click
   on waypoint in flight plan table or map to edit.
 * Added columns for wind forecast and calculated altitude to flight plan table.
 * Added button for column settings to flight plan window.
@@ -346,7 +346,7 @@ This page contains changes for the current version only. See [CHANGELOG.txt](htt
 * Now showing more hints why menu items are disabled, like `no procedure`, `hidden on map` or `is
   destination`.
 * Added hints for mouse click modifiers like `Ctrl+Click` to map context menu.
-* Procedures can now be deleted from the map context menu by right clicking on a procedure waypoint.
+* Procedures can now be deleted from the map context menu by right-clicking on a procedure waypoint.
 * Mouse `Ctrl+Wheel` can now be used to quickly increase and decrease details in map.
 * Added distance to last flight plan leg to airport and navaid tooltip. This helps when building
   plans manually.
@@ -387,7 +387,7 @@ This page contains changes for the current version only. See [CHANGELOG.txt](htt
 * Added separate airport search field to logbook search window which filters by both departure and
   destination. Departure and destination search fields were moved to additional search options line.
 * Added more airport related menu items to logbook context menu: `Show Information`, `Show on Map`,
-  `Set as destination`, `Set as Departure` and `Add as alternate`. Right click on departure or
+  `Set as destination`, `Set as Departure` and `Add as alternate`. Right-click on departure or
   destination airport name or ICAO field in the search table to enable these menu items.
 * Option for CSV header in logbook export added. Added header detection on CSV import.
 
@@ -402,8 +402,8 @@ This page contains changes for the current version only. See [CHANGELOG.txt](htt
 
 ### Userpoints
 
-* New userpoints can now be created as a copy when right clicking on the map. This means that all
-  fields are taken from a present userpoint on the map if you right click on it and select `Add
+* New userpoints can now be created as a copy when right-clicking on the map. This means that all
+  fields are taken from a present userpoint on the map if you right-click on it and select `Add
   Userpoint`.
 * Corrected default types for userpoint when creating a userpoint based on navaid. Now setting
   types `VOR`, `NDB` and others correctly.

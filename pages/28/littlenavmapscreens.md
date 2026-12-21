@@ -1,7 +1,7 @@
 ---
 layout: subpage
 title:  "Screenshots of new 2.8 Features"
-date:   2024-07-07 12:00 +0200
+date:   2026-12-21 16:00:00 +0100
 ---
 
 [Alex’ Projects](/index.html)
@@ -44,7 +44,7 @@ See the included `CHANGELOG.txt` or [here](https://github.com/albar965/littlenav
 ---
 
 | <a href="/assets/images/28/msa.jpg"><img src="/assets/images/28/msa.jpg"></a> | <a href="/assets/images/28/msadiagram.jpg"><img src="/assets/images/28/msadiagram.jpg"></a> |
-| Minimum sector altitude (MSA) is a new map feature. See [Minimum Sector Altitude](https://www.littlenavmap.org/manuals/littlenavmap/release/2.8/en/MSA.html) for more information. | Right clicking on a MSA symbol allows to add a to-scale diagram for a sector ([Add MSA Diagram](https://www.littlenavmap.org/manuals/littlenavmap/release/2.8/en/MAPDISPLAY.html#add-msa-diagram-add-msa-diagram). |
+| Minimum sector altitude (MSA) is a new map feature. See [Minimum Sector Altitude](https://www.littlenavmap.org/manuals/littlenavmap/release/2.8/en/MSA.html) for more information. | Right-clicking on a MSA symbol allows to add a to-scale diagram for a sector ([Add MSA Diagram](https://www.littlenavmap.org/manuals/littlenavmap/release/2.8/en/MAPDISPLAY.html#add-msa-diagram-add-msa-diagram). |
 
 <br/>
 ---

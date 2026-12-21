@@ -1,7 +1,7 @@
 ---
 layout: subpage
 title:  "Little Navmap Screenshots"
-date:   2022-12-23 20:00:00 +0100
+date:   2026-12-21 16:00:00 +0100
 ---
 [Alex’ Projects](index.html) ► Little Navmap Screenshots
 
@@ -9,9 +9,11 @@ date:   2022-12-23 20:00:00 +0100
 
 See also:
 
-[**► Screenshots of new 2.8 Features**](/pages/28/littlenavmapscreens.html)
+[**► Screenshots of 3.2 Versions**](/pages/32/littlenavmapscreens.html)
 
-[**► Screenshots of new 2.6 Features**](/pages/26/littlenavmapscreens.html)
+[**► Screenshots of 2.8 Versions**](/pages/28/littlenavmapscreens.html)
+
+[**► Screenshots of 2.6 Versions**](/pages/26/littlenavmapscreens.html)
 
 ----
 
