@@ -86,7 +86,7 @@ Master Your Flight Planning: The Comprehensive Illustrated Guide to Little Navma
 Updated chapters:
 
 * [Options](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/OPTIONS.html)
-* [Elevation](Profile https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/PROFILE.html)
+* [Elevation Profile](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/PROFILE.html)
 * [Markers](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/MAPMARKER.html)
 * [Map Drag and Drop Edit Mode](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/MAPFPEDIT.html)
 * [Departure and Destination Runway](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/CUSTOMPROCEDURE.html)
