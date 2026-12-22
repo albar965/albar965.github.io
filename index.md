@@ -1,8 +1,8 @@
 ---
 layout: index
 title:  "Alex' Projects"
-date:   2026-11-24 15:00 +0100
-release-version: 3.0.18
+date:   2026-12-22 12:00 +0100
+release-version: 3.2.5
 ---
 
 <!-- VERSION_NUMBER_TODO Change release-version above. -->
@@ -45,24 +45,32 @@ release-version: 3.0.18
   </b>
 </p>
 
-#### Latest Stable Release
+<!-- TODO >>>>>>>>>> Update with last generated header from release ============================= -->
 
-<!-- TODO Update with last generated header from release -->
+#### Latest Stable Release - Direct Downloads
 
-[**► Windows 64-bit Installer \(*MSFS 2020, MSFS 2024 and X-Plane*\)** - LittleNavmap-win64-{{ page.release-version }}-Install.exe](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-win64-{{ page.release-version }}-Install.exe)<br/>
-[**► macOS** - LittleNavmap-macOS-{{ page.release-version }}.zip](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-macOS-{{ page.release-version }}.zip)<br/>
-[**► Linux \(64 bit, based on Ubuntu 24.04\)** - LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}.tar.xz](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}.tar.xz)<br/>
-[**► Linux Debian Installation Package \(64 bit, based on Ubuntu 24.04\)** - LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}-1_amd64.deb](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}-1_amd64.deb)
+##### Windows
 
-**Other Versions:**
+[**► Little Navmap Windows 64-bit Installer - preferred for Windows** - LittleNavmap-win64-{{ page.release-version }}-Install.exe](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-win64-{{ page.release-version }}-Install.exe)<br/>
+[► Little Navmap Windows 64-bit Zip - can run in portable mode - LittleNavmap-win64-{{ page.release-version }}.zip](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-win64-{{ page.release-version }}.zip)
 
-[► Windows 32-bit Installer \(*only for FSX and P3D*\) - LittleNavmap-win32-{{ page.release-version }}-Install.exe](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-win32-{{ page.release-version }}-Install.exe)<br/>
-[► Linux \(64 bit, based on Ubuntu 22.04 for Debian or older systems\) - LittleNavmap-linux-ubuntu-22.04-{{ page.release-version }}.tar.xz](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-22.04-{{ page.release-version }}.tar.xz)<br/>
-[► Linux Debian Installation Package \(64 bit, based on Ubuntu 22.04\) - LittleNavmap-linux-ubuntu-22.04-{{ page.release-version }}-1_amd64.deb](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-22.04-{{ page.release-version }}-1_amd64.deb)
+[► Little Navconnect Windows 32-bit Zip - required to connect to FSX or P3D - LittleNavconnect-win32-3.0.17.zip](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavconnect-win32-3.0.17.zip)
 
-Zipped Windows releases without installer are available in the alternative download locations below or from the release assets at [GitHub - Little Navmap Releases - Version {{ page.release-version }}](https://github.com/albar965/littlenavmap/releases/v{{ page.release-version }}) \(scroll down to `Assets`\).
+##### macOS
+
+[**► Little Navmap Apple macOS - Universal Binary for Intel and Silicon** - LittleNavmap-macOS-{{ page.release-version }}.zip](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-macOS-{{ page.release-version }}.zip)
+
+##### Linux
+
+[**► Little Navmap Linux - 64 bit, Ubuntu 26.04** - LittleNavmap-linux-ubuntu-26.04-{{ page.release-version }}.tar.xz](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-26.04-{{ page.release-version }}.tar.xz)<br/>
+[**► Little Navmap Linux Debian Installation Package - 64 bit, Ubuntu 26.04** - LittleNavmap-linux-ubuntu-26.04-{{ page.release-version }}-1_amd64.deb](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-26.04-{{ page.release-version }}-1_amd64.deb)
+
+[► Little Navmap Linux - 64 bit, Ubuntu 24.04 - LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}.tar.xz](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}.tar.xz)<br/>
+[► Little Navmap Linux Debian Installation Package - 64 bit, Ubuntu 24.04 - LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}-1_amd64.deb](https://github.com/albar965/littlenavmap/releases/download/v{{ page.release-version }}/LittleNavmap-linux-ubuntu-24.04-{{ page.release-version }}-1_amd64.deb)
 
 **[► Alternative Download Locations](https://albar965.github.io/downloads.html).** Look into sub-folders for beta, development or release candidates.
+
+<!-- TODO <<<<<<<<<< Update with last generated header from release ============================= -->
 
 <p style="color: #c00000; background: rgba(250, 220, 220, 0.5); font-size: 1em;">
   <b>
@@ -73,7 +81,8 @@ Zipped Windows releases without installer are available in the alternative downl
 
 ## The Little Navmap Handbook
 
-[**► Flying Low: The Little Navmap Handbook - Updated for Little Navmap 3.2 Versions**](https://flying-low.net/product/littlenavmap/) **The Comprehensive Illustrated Guide to Little Navmap by Dave Britzius: 570+ Pages**
+| ---- | ---- |
+| [![The Little Navmap Handbook](assets/images/32/Cover-page-LNM-3.2.2-Portrait_small.jpg)](https://flying-low.net/product/littlenavmap/) | [**► Flying Low: The Little Navmap Handbook - Updated for Little Navmap 3.2 Versions**](https://flying-low.net/product/littlenavmap/) **The Comprehensive Illustrated Guide to Little Navmap by Dave Britzius: 570+ Pages** |
 
 ## Little Navmap Links
 
@@ -107,7 +116,7 @@ Zipped Windows releases without installer are available in the alternative downl
 ![Little Navmap](assets/images/navroute.png) **_Little Navmap_ is a power tool**, a free open source flight planner, navigation tool, moving map,
 airport search and airport information system for **Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11, X-Plane 12, Flight Simulator X and Prepar3D** and is available for **Windows, Apple macOS and Linux**.
 
-**_Little Navmap_ does not track its users and does not display advertisements.**
+**_Little Navmap_ does not need a subscription, does not track its users and does not display advertisements.**
 
 _Little Navmap_ comes with a **detailed user manual including several tutorials** which is available online as well as in PDF and other formats like EPUB.
 **Help buttons** in all relevant areas of the program display corresponding chapters in the online manual on click.
@@ -119,7 +128,7 @@ FMS Data Manager](https://navigraph.com/apps/navigation-data/fms-data-manager)**
 **The navigaton data of _Little Navmap_ can be updated with Navigraph and it is also compatible with XPNavData.**
 
 | ---- | ---- |
-| [![Little Navmap 2.2.2 spherical map projection and elevation profile with flight plan](assets/images/spherical_small.jpg)](assets/images/spherical.jpg) | [![Little Navmap 2.2.2 sun shadow on globe](assets/images/sunshadow_small.jpg)](assets/images/sunshadow.jpg) |
+| [![Little Navmap 3.2 - Dark Mode, OpenTopoMap, Flight Plan Table, Airport Weather Report, Airport Tooltip on the Map and Procedure Search](assets/images/32/dark_small.jpg)](assets/images/32/dark.jpg) | [![Little Navmap 3.2 - Approach with TRICOLOR VASI, Airport Runway Information and Airport Tooltip in Procedure Search](assets/images/32/sandane_small.jpg)](assets/images/32/sandane.jpg) |
 
 A widely configurable **map display** using the OpenStreetMap as a background map which is only one
 option of many online and included offline maps. The map shows airports, navaids (VOR, NDB, ILS and
@@ -127,6 +136,9 @@ more), MORA (minimum off-route altitude) altitude grid, MSA (minimum sector alti
 airways, en-route holdings, airspaces, oceanic tracks, high altitude winds, AI or multiplayer
 aircraft and ships as well as airport weather and winds aloft. A seamlessly integrated **airport
 diagram** displays taxiways, displaced thresholds, overrun areas, aprons, parking spots and more.
+
+| ---- | ---- |
+| [![Little Navmap 3.2 - Spherical Projection, Thunderforest Map, Fuel Report and Airport Search](assets/images/32/spherical_small.jpg)](assets/images/32/spherical.jpg) | [![Spherical and OpenTopoMap](/assets/images/32/globe_small.jpg)](/assets/images/32/globe.jpg) |
 
 Users can place **range rings**, **airport traffic patterns**, **holdings** or **minimum sector altitude diagrams** for visual guidance on the map.
 
@@ -142,7 +154,7 @@ flight plan editing on the map. The program can read the PLN, FMS and FLP and mo
 
 Selecting departure and destination runways allows to have extended runway center lines and vertical guidance in the elevation profile.
 
-Several flight plan formats can be exported using the **flight plan multiexport** feature with one click.
+Flight plans formats can be exported using the **flight plan multiexport** feature with one click.
 
 Flight plans can be easily exchanged with **SimBrief**.
 
@@ -167,7 +179,7 @@ _Little Navmap_ comes with its own **logbook** allowing to automatically record,
 logbook entries. The logbook records the flight plan and the flown track which can be exported to
 GPX files.
 
-**Oceanic and other tracks** like NAT can be downloaded, shown on the map and can be used for
+**Oceanic NAT tracks** can be downloaded, shown on the map and can be used for
 automatic flight plan calculation.
 
 | ---- | ---- |
@@ -184,7 +196,7 @@ any device across a network.
 **Supported Flight Simulators:** All FSX versions from SP2 up, Flight Simulator - Steam Edition,
 Prepar3D v4, v5, v6, Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11 and X-Plane 12.
 
-**Supported platforms:** Windows 7/8/10/11, Apple macOS (High Sierra 10.13 or later) and Linux (64 bit only).
+**Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
 
 [![Little Navmap](assets/images/Tipp_FSMagazin_D_Neu_2014_50.png)](https://www.facebook.com/FSMAGAZIN/posts/1349379408450042)
 
@@ -199,7 +211,7 @@ simulator remotely across the network.
 **Supported Flight Simulators:** All FSX versions from SP2 up, Flight Simulator - Steam Edition,
 Prepar3D v4, v5, v6, Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11 and X-Plane 12.
 
-**Supported platforms:** Windows 7/8/10/11, Apple macOS (High Sierra 10.13 or later) and Linux (64 bit only).
+**Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
 
 [**► User manuals for _Little Navmap_ and _Little Navconnect_**](/manuals.html)
 
@@ -222,7 +234,7 @@ The plugin can be easily installed from within *Little Navmap* in menu `Tools` -
 
 **Supported Flight Simulators:** X-Plane 11 and X-Plane 12.
 
-**Supported platforms:** Windows 7/8/10/11, Apple macOS (High Sierra 10.13 or later) and Linux (64 bit only).
+**Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
 
 [**► _Little Navmap_ User Manual - Little Xpconnect**](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/XPCONNECT.html)
 

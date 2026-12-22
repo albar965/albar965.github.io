@@ -1,9 +1,9 @@
 ---
 layout: subpage
 title:  "User Manuals"
-date:   2025-04-20 13:00 +0200
-release-version: 3.0
-release-version-beta: 3.0
+date:   2026-12-22 12:00 +0100
+release-version: 3.2
+release-version-beta: 3.2
 ---
 
 <!-- VERSION_NUMBER_TODO update branch -->

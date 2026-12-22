@@ -17,3 +17,7 @@ date:   2024-07-07 12:00 +0200
 **Spherical Projection, Thunderforest Map, Fuel Report and Airport Search**
 
 [![Spherical and OpenTopoMap](/assets/images/32/spherical.jpg)](/assets/images/32/spherical.jpg)
+
+**Spherical Projection, full Globe Thunderforest Map and Logbook**
+
+[![Spherical and OpenTopoMap](/assets/images/32/globe.jpg)](/assets/images/32/globe.jpg)

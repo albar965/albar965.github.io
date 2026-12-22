@@ -1,8 +1,8 @@
 ---
 layout: subpage
 title:  "Little Navmap - Frequently asked Questions"
-release-version: 3.0.18
-date:   2026-11-27 17:00 +0100
+release-version: 3.2.5
+date:   2026-12-22 12:00 +0100
 ---
 
 <!-- VERSION_NUMBER_TODO Change release-version above. -->
@@ -16,7 +16,7 @@ date:   2026-11-27 17:00 +0100
 **Always update to the latest version if you have issues. The latest can be found here:**<br/>
 [► **Alex’ Projects - Little Navmap Downloads**](https://albar965.github.io/index.html)
 
-**It is advisable not to downgrade to an earlier version, as it can corrupt the user settings.**
+**It is not advisable to downgrade to an earlier version, as it can corrupt the user settings.**
 
 **Use your browser search function (usually `Ctrl+F` for Windows and Linux or `⌘+F` for macOS) to find topics or keywords.**
 
@@ -42,6 +42,7 @@ Read below if you plan to use *Little Navmap* on a remote computer across a netw
 1. [**After downloading in Windows Edge I see an error message** `Program isn’t commonly downloaded. Make sure you trust Little Navmap` \(or similar\)](#windows-download)
 1. [**VirusTotal detects malware in the downloads**](#virus-total-false-positive)
 1. [The program, all menus and windows look blurry](#blurry)
+1. [**The program is slow or the map stutters**](#slow)
 1. [Can I publish screenshots of _Little Navmap_, flight plans or other files made with _Little Navmap_?](#copyright)
 1. [Where are the log and configuration files?](#log-and-config-files)
 1. [I found an issue or have a proposal](#issue-proposal)
@@ -107,7 +108,7 @@ Read below if you plan to use *Little Navmap* on a remote computer across a netw
 
 ### Map Display {#mapdisplay}
 
-1. [The map moves jerky or I see stutters in _Little Navmap_ while scrolling or zooming](#jerky-map)
+1. [**The map stutters while scrolling or zooming**](#jerky-map)
 1. [I cannot remove a traffic pattern, a holding or measurement lines](#remove-pattern)
 1. [Map is fuzzy and not updating](#map-no-update)
 1. [Map background is black](#map-black)
@@ -438,8 +439,8 @@ See this Avsim post for information how to clear the cache: [OpenStreetMap Block
 
 #### How can I create a flight plan [**▲**](#top) [🔗](#flightplan) {#flightplan}
 
-Zoom to an airport in the map and right click on it. Select `Set ... as Flight Plan Departure`. Look for another airport
-on the map, right click and select `Set ... as Flight Plan Destination`.
+Zoom to an airport in the map and right-click on it. Select `Set ... as Flight Plan Departure`. Look for another airport
+on the map, right-click and select `Set ... as Flight Plan Destination`.
 
 That's it. You just built a simple flight plan.
 
@@ -535,7 +536,7 @@ SimConnect interface and cannot rely on files anymore. All files used by Little 
 2020 were dropped due to the streaming only approach of MSFS 2024. This required a full new data
 compiler implementation.
 
-- **Detection of add-on airports is not possible.** Right click on an airport icon on the map, the
+- **Detection of add-on airports is not possible.** Right-click on an airport icon on the map, the
   airport search result table or the flight plan table and use the function `Mark Airport as add-on`
   which will add a userpoint on top of an airport marking it as an add-on.
 - **Some airports have an unknown runway surface.** Therefore, it cannot be determined if an airport has
@@ -625,7 +626,7 @@ You can download and unpack the Zip archive for a manual installation if this bo
 
 **Third-party download sites are beyond my control, may offer outdated versions, and might be compromised.**
 
-#### The program, all menus and windows look blurry
+#### The program, all menus and windows look blurry [**▲**](#top) [🔗](#blurry) {#blurry}
 
 Disable the FreeType font engine on Windows on options page `Display and Text`.
 Enabling this option results in better and faster text display on the map, especially for rotated labels.
@@ -633,6 +634,22 @@ But the text will appear slightly blurred throughout the whole application. Dese
 avoid the slightly blurred text in menus and application windows.
 
 See [Little Navmap User Manual - Options -  Use FreeType font engine on Windows](https://www.littlenavmap.org/manuals/littlenavmap/release/3.0/en/OPTIONS.html#use-freetype-font-engine-on-windows).
+
+#### The program is slow or the map stutters [**▲**](#top) [🔗](#slow) {#slow}
+
+- Show less features on the map. Especially airways and airspaces are hard. Reset map details back to default in menu `Map` if needed.
+- Do not use large flight plans with hundreds of waypoints but split plans like around-the-world tours up.
+- Limit the visible user aircraft trail points in options on page `Map Aircraft Trail`. Using not more than 5,000 points is recommended.
+- Use another display mode in options on page `Map Navigation` in section `Details while scrolling the map`. Use `Normal` or `Low.
+- Using the option `Flight Simulator` in menu `Weather` -> `Airport Weather Source` for airport weather symbols
+  can cause performance issues and stuttering map movement when using *Little Navconnect*, FSX and/or P3D.
+  Disable this or use another weather option like NOAA if you see issues. All other weather options are ok.
+- Try to toggle the `Use freetype font engine` on options page `Display and Text` on or off if you use Windows.
+- Do not use another user interface font than the default on page `Display and Text`. Some Windows fonts are broken and cannot be used by the Qt library.
+- Use another user interface style in menu `Window`.
+- Exclude the installation folder of *Little Navmap* from anti-virus scanning.
+- Exclude the [settings folder](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/FILES.html#settings-directory)
+  from anti-virus scanning. Anti-virus can significantly slow down startup, loading of the scenery library and more.
 
 #### Can I publish screenshots of _Little Navmap_, flight plans or other files made with _Little Navmap_? [**▲**](#top) [🔗](#copyright) {#copyright}
 
@@ -1111,10 +1128,12 @@ Another reason can be the search window taking up too much space:
 <!-- ================================================================================================ -->
 <!-- ================================================================================================ -->
 
-#### The map moves jerky or I see stutters in _Little Navmap_ while scrolling or zooming [**▲**](#top) [🔗](#jerky-map) {#jerky-map}
+#### The map stutters while scrolling or zooming [**▲**](#top) [🔗](#jerky-map) {#jerky-map}
 
 You might have selected too many details. Go to main menu -&gt; `View` -&gt; `Details` -&gt; `Default Detail`.
 Recommended is to disable all unneeded features like airways when flying.
+
+See also [The program is slow](#slow) for more suggestions.
 
 #### I cannot remove a traffic pattern, a holding or measurement lines [**▲**](#top) [🔗](#remove-pattern) {#remove-pattern}
 
@@ -1191,7 +1210,7 @@ Options can be accessed in the application menu `Little Navmap` -&gt; `Preferenc
 #### I get a message complaining about an unidentified developer on macOS [**▲**](#top) [🔗](#macos-unidentified-developer) {#macos-unidentified-developer}
 
 First move the extracted archive out of the folder `Downloads`.
-Then right click or `Ctrl+Click` on the application and select `Open`. Confirm the dialog to run the program.
+Then right-click or `Ctrl+Click` on the application and select `Open`. Confirm the dialog to run the program.
 
 You probably have to enter an administrator name and password once. The program can be started normally after this procedure.
 
