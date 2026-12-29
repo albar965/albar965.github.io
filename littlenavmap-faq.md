@@ -2,7 +2,7 @@
 layout: subpage
 title:  "Little Navmap - Frequently asked Questions"
 release-version: 3.2.5
-date:   2026-12-22 12:00 +0100
+date:   2026-12-29 16:00 +0100
 ---
 
 <!-- VERSION_NUMBER_TODO Change release-version above. -->
@@ -640,16 +640,23 @@ See [Little Navmap User Manual - Options -  Use FreeType font engine on Windows]
 - Show less features on the map. Especially airways and airspaces are hard. Reset map details back to default in menu `Map` if needed.
 - Do not use large flight plans with hundreds of waypoints but split plans like around-the-world tours up.
 - Limit the visible user aircraft trail points in options on page `Map Aircraft Trail`. Using not more than 5,000 points is recommended.
-- Use another display mode in options on page `Map Navigation` in section `Details while scrolling the map`. Use `Normal` or `Low.
+- Use another display mode in options on page `Map Navigation` in section `Details while scrolling the map`.
+  Use `Normal` or, even better, `Low`.
 - Using the option `Flight Simulator` in menu `Weather` -> `Airport Weather Source` for airport weather symbols
   can cause performance issues and stuttering map movement when using *Little Navconnect*, FSX and/or P3D.
   Disable this or use another weather option like NOAA if you see issues. All other weather options are ok.
 - Try to toggle the `Use freetype font engine` on options page `Display and Text` on or off if you use Windows.
-- Do not use another user interface font than the default on page `Display and Text`. Some Windows fonts are broken and cannot be used by the Qt library.
+- Do not use another user interface font than the default on page `Display and Text`. Some Windows fonts are broken and cannot be
+  used by the Qt library.
 - Use another user interface style in menu `Window`.
-- Exclude the installation folder of *Little Navmap* from anti-virus scanning.
-- Exclude the [settings folder](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/FILES.html#settings-directory)
+- Exclude the installation directory of *Little Navmap* from anti-virus scanning.
+- Exclude the [settings directory](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/FILES.html#settings-directory)
   from anti-virus scanning. Anti-virus can significantly slow down startup, loading of the scenery library and more.
+- Press the `Ctrl` key when starting up *Little Navmap* to select the safe mode settings. This will allow you to bypass the
+  loading of default files and resetting of settings in case of problems.
+- As a last resort you can try to reset all settings and databases back to default by renaming the settings directory `ABarthel`.
+  [Little Navmap User Manual - Settings Directory](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/FILES.html#settings-directory).
+  Do not delete but rename the directory in case you'd like to have a backup. Note that this directory also contains the logbook and userpoints.
 
 #### Can I publish screenshots of _Little Navmap_, flight plans or other files made with _Little Navmap_? [**▲**](#top) [🔗](#copyright) {#copyright}
 
@@ -843,7 +850,7 @@ This is not an error message but merely a reminder that the layout of encrypted 
 
 **Encrypted, locked down add-on airports in MSFS cannot be read by Little Navmap.**
 
-The add-on is locked down with a DRM ([Digital _Restriction_ Management](https://en.wikipedia.org/wiki/Digital_rights_management)) scheme if you find a file `BGL.fsarchive` in the add-on folders. _Little Navmap_ will not show a new airport or only the stock airport if an add-on replaces a stock one.
+The add-on is locked down with a DRM ([Digital _Restriction_ Management](https://en.wikipedia.org/wiki/Digital_rights_management)) scheme if you find a file `BGL.fsarchive` in the add-on directories. _Little Navmap_ will not show a new airport or only the stock airport if an add-on replaces a stock one.
 
 Buy add-ons directly from developers instead of the Microsoft market which enforces encryption. Alternatively you can also use and support freeware scenery.
 
