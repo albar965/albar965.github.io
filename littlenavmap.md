@@ -1,7 +1,7 @@
 ---
 layout: subpage
 title:  "Little Navmap"
-date:   2025-03-25 13:00 +0100
+date:   2027-01-01 21:00 +0100
 ---
 
 **Translate this page on the fly into your language using** [Google Translate](https://translate.google.com/translate?sl=en&u=https%3A%2F%2Falbar965.github.io%2Flittlenavmap.html). <small>Note that this can break download links.</small>
@@ -30,11 +30,12 @@ date:   2025-03-25 13:00 +0100
 
 [![Little Navmap](assets/images/Tipp_FSMagazin_D_Neu_2014_50.png)](https://www.facebook.com/FSMAGAZIN/posts/1349379408450042)
 
-## Version 2.8 Features
+## Version 3.2 Features
 
 * *Little Navmap* is a **free** open source flight planner, navigation tool, moving map, airport
   search and airport information system.
 * Supported platforms: **Windows 10/11, macOS \(Big Sur 11 or later\) and Linux \(64 bit only\)**.
+  Note that Windows 7 is not supported.
 * **Supported Flight Simulators:** All FSX versions from SP2 up, Flight Simulator - Steam Edition,
   Prepar3D v4, v5, v6, Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11 and X-Plane 12.
 * Comes with the following user interface languages: **Brazilian Portuguese, Chinese (draft), Dutch (draft), English, French, German and Italian**

@@ -1,7 +1,7 @@
 ---
 layout: index
 title:  "Alex' Projects"
-date:   2026-12-22 12:00 +0100
+date:   2027-01-01 21:00 +0100
 release-version: 3.2.5
 ---
 
@@ -197,6 +197,7 @@ any device across a network.
 Prepar3D v4, v5, v6, Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11 and X-Plane 12.
 
 **Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
+Note that Windows 7 is not supported.
 
 [![Little Navmap](assets/images/Tipp_FSMagazin_D_Neu_2014_50.png)](https://www.facebook.com/FSMAGAZIN/posts/1349379408450042)
 
@@ -212,6 +213,7 @@ simulator remotely across the network.
 Prepar3D v4, v5, v6, Microsoft Flight Simulator 2020, Microsoft Flight Simulator 2024, X-Plane 11 and X-Plane 12.
 
 **Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
+Note that Windows 7 is not supported.
 
 [**► User manuals for _Little Navmap_ and _Little Navconnect_**](/manuals.html)
 
@@ -235,6 +237,7 @@ The plugin can be easily installed from within *Little Navmap* in menu `Tools` -
 **Supported Flight Simulators:** X-Plane 11 and X-Plane 12.
 
 **Supported platforms:** Windows 10/11, Apple macOS (Big Sur 11 or later) and Linux (64 bit only).
+Note that Windows 7 is not supported.
 
 [**► _Little Navmap_ User Manual - Little Xpconnect**](https://www.littlenavmap.org/manuals/littlenavmap/release/latest/en/XPCONNECT.html)
 
