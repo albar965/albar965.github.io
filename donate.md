@@ -1,7 +1,7 @@
 ---
 layout: subpage
 title:  "Donations / Spenden"
-date:   2025-03-25 13:00 +0100
+date:   2027-01-01 21:00 +0100
 ---
 
 **Translate this page on the fly into your language using** [Google Translate](https://translate.google.com/translate?sl=en&u=https%3A%2F%2Falbar965.github.io%2Fdonate.html). <small>Note that this can break external links.</small>
@@ -27,6 +27,8 @@ If you prefer an **EU bank transfer**, just send me an email and I will send bac
 
 ## PayPal
 
+**Click on the button below to go to the PayPal donation page.**
+
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
 <input type="hidden" name="cmd" value="_s-xclick">
 <input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
@@ -37,7 +39,9 @@ If you prefer an **EU bank transfer**, just send me an email and I will send bac
 
 ## Stripe
 
-**Stripe allows various payment methods like credit cards.**
+**Stripe allows various payment methods like credit cards, IDEAL and more.**
+
+**Click on the button "Donate" below or scan the QR code to go to the Stripe donation page.**
 
 <script async
   src="https://js.stripe.com/v3/buy-button.js">
